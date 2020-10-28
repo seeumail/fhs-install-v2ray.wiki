@@ -2,15 +2,22 @@ Migrate from the old script to this
 Dct Mei edited this page on Aug 17 · 5 revisions
 從舊指令碼遷移至此
 請確保你正在使用主流且不過時的發行版。
+
 停止 V2Ray 服務
+
 `# systemctl disable v2ray.service --now`
+
 移除原有文檔
+
 `# rm -r /usr/bin/v2ray/`
 `# rm /etc/systemd/system/v2ray.service`
 `# rm /lib/systemd/system/v2ray.service`
 `# rm /etc/init.d/v2ray`
+
 遷移配置文檔
+
 `# mv /etc/v2ray/ /usr/local/etc/`
+
 如果你不想遷移配置文檔，請在下載腳本後自行修改：
 
 `# vim install-release.sh`
